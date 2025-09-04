@@ -1,0 +1,144 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');/*Um link absoluto de estilização de fontes do Google Fonts*/
+*{
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    min-height: 100vh;
+    width: 100%;
+    background: #c8e8e9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.container{
+    width: 80%;
+    background: #fff;
+    border-radius: 6px;
+    padding: 30px 60px 40px 40px;
+    box-shadow: 0 5px 10px 5px rgba(0, 0, 0, 0.2)
+}
+.container .content{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.container .content .lado-esquerdo{
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+    position: relative;
+}
+ .content .lado-esquerdo::before{
+    content:'';
+    position: absolute;
+    height: 70%;
+    width: 2px;
+    right: -15px;
+    top: 50%;
+    transform: translateY(-50%);
+    background: #afafb6;
+ }
+.content .lado-esquerdo .detalhes{
+    margin: 14px;
+    text-align: center;
+}
+.content .lado-esquerdo .detalhes i{
+    font-size: 30px;
+    color: #3e2093;
+    margin-bottom: 10px;
+}
+.content .lado-esquerdo .detalhes .topic{
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.content .lado-esquerdo .detalhes .texto-um,
+.content .lado-esquerdo .detalhes .texto-dois{
+    font-size: 15px;
+    color: #afafb6;
+}
+
+.container .content .lado-direito{
+    width: 75%;
+    margin-left: 75px;
+}
+.content .lado-direito .topic-text{
+    font-size: 23px;
+    font-weight: 600;
+    color: #3e2093;
+}
+.lado-direito .input-box{
+    height: 50px;
+    width: 100%;
+    margin: 12px 0;
+}
+.lado-direito .input-box input,
+.lado-direito .input-box textarea{
+    height: 100%;
+    width: 100%;
+    border: none;
+    font-size: 16px;
+    background: #F0F1F8;
+    border-radius: 6px;
+    padding: 0 15px;
+}
+.lado-direito .message-box{
+    min-height: 110px;
+}
+.lado-direito .button{
+    display: inline-block;
+    margin-top: 6px;
+}
+.lado-direito .button input[type="button"]{
+    color: #fff;
+    font-size: 18px;
+    outline: none;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    background: #3e2093;
+    cursor: pointer;
+    transition: all 0.3 ease;
+}
+.button input[type="button"]:hover{
+    background: #5028bc;
+}
+@media (max-width:950px){
+    .container{
+    width: 90%;
+    padding: 30px 35px 40px 35px;
+}
+
+}
+@media (max-width:805px){
+    .container{
+        margin: 40px 0;
+        height: 100%;
+}
+.container .content{
+    flex-direction:column-reverse;
+}
+.container .content .lado-esquerdo{
+    width: 100%;
+    flex-direction: row;
+    margin-top: 40px;
+    justify-content: center;
+    flex-wrap:wrap;
+}
+.container .content .lado-esquerdo::before{
+    display:none;
+}
+.container .content .lado-direito{
+
+    width: 100%;
+    margin-left: 0;
+
+}
+}
